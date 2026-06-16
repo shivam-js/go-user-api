@@ -1,0 +1,12 @@
+.env
+
+/bin
+/dist
+
+*.exe
+*.log
+
+.vscode
+.idea
+
+coverage.out
